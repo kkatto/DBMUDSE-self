@@ -1,0 +1,1 @@
+/usr/bin/c++   -O3 -march=native -fopenmp   -fopenmp CMakeFiles/dbmudse_benchmark.dir/src/main.cpp.o  -o dbmudse_benchmark  /usr/lib/x86_64-linux-gnu/libssl.so /usr/lib/x86_64-linux-gnu/libcrypto.so /usr/lib/gcc/x86_64-linux-gnu/9/libgomp.so /usr/lib/x86_64-linux-gnu/libpthread.so 
