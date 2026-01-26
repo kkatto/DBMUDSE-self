@@ -1,0 +1,11 @@
+Pending_Ops,Strategy,Sync_Time_ms
+1000,Pure_Delta,0.188631
+1000,With_Snapshot,0.108592
+5000,Pure_Delta,0.91913
+5000,With_Snapshot,0.278891
+10000,Pure_Delta,1.72176
+10000,With_Snapshot,0.564469
+20000,Pure_Delta,3.702
+20000,With_Snapshot,1.17519
+50000,Pure_Delta,10.3966
+50000,With_Snapshot,2.64461

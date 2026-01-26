@@ -1,0 +1,16 @@
+Strategy,Accumulated_Ops,Download_Size_KB
+Pure_Delta,1000,0.03125
+Pure_Delta,5000,125.031
+Pure_Delta,10000,281.281
+Pure_Delta,20000,593.781
+Pure_Delta,50000,1531.28
+Pure_Snapshot,1000,0.0195312
+Pure_Snapshot,5000,11.7266
+Pure_Snapshot,10000,11.7266
+Pure_Snapshot,20000,11.7266
+Pure_Snapshot,50000,11.7266
+Hybrid_Tau2000,1000,0.03125
+Hybrid_Tau2000,5000,74.2266
+Hybrid_Tau2000,10000,42.8828
+Hybrid_Tau2000,20000,42.7266
+Hybrid_Tau2000,50000,42.2578
