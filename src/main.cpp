@@ -339,7 +339,7 @@ int main(int argc, char *argv[]) {
         vector<Strategy> strategies = {
             {"Pure_Delta", 99999999}, // TAU 无穷大
             {"Pure_Snapshot", 0},    // TAU 为 0
-            {"Hybrid_Tau500", 500},
+            {"Hybrid_Tau100", 100},
             {"Hybrid_Tau2000", 2000},
         };
 
@@ -375,7 +375,7 @@ int main(int argc, char *argv[]) {
         vector<Strategy> strategies = {
             {"Pure_Delta", 99999999}, // TAU 无穷大
             {"Pure_Snapshot", 0},    // TAU 为 0
-            {"Hybrid_Tau500", 500},
+            {"Hybrid_Tau50", 50},
             {"Hybrid_Tau2000", 2000},
         };
 
